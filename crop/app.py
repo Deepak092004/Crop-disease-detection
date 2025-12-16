@@ -5,7 +5,7 @@ import torchvision.transforms as transforms
 import torchvision.models as models
 from PIL import Image
 import json
-
+ 
 # -------------------------------
 # Load class indices (0–37 mapping)
 # -------------------------------
